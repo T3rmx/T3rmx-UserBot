@@ -1,0 +1,5904 @@
+{
+  "summary": {
+    "total": 106,
+    "exec_ok": 106,
+    "failed": 0,
+    "with_ar_cmd": 94,
+    "with_bot_cmd": 0,
+    "with_on": 34,
+    "by_classification": {
+      "load_ok": 106
+    },
+    "missing_external_modules": {}
+  },
+  "results": [
+    {
+      "file": "__init__.py",
+      "name": "__init__",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "afk.py",
+      "name": "afk",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "سليب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "سليب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "سليب_ميديا(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "سليب_ميديا",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "احچي.py",
+      "name": "احچي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "احجي(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "احجي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "استخرج(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "استخرج",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ادوات_الروابط.py",
+      "name": "ادوات_الروابط",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "دنس(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "دنس",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "مصغر(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "مصغر",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "(?:اخفاء|رابط_مخفي)(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "اخفاء / رابط_مخفي",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اشراف عام.py",
+      "name": "اشراف عام",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "ارفع(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "نزل(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اضافة.py",
+      "name": "اضافة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "ضيف ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "اضافة_جهاتي ?(.*)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اغنية.py",
+      "name": "اغنية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "بحث(320)?(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "بحث",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "فيديو(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "فيديو",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "اسم الاغنية$",
+          "command": null
+        },
+        {
+          "pattern": "بحث2(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "بحث2",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الادمن.py",
+      "name": "الادمن",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "الصورة( -وضع| -حذف)$",
+          "command": [
+            "الصورة",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": "رفع مشرف(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "رفع مشرف",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": "تنزيل الكل(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تنزيل الكل",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": "طرد(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "طرد",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": "حظر(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "حظر",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": "الغاء حظر(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الغاء حظر",
+            "aadmin"
+          ]
+        },
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الاذاعه.py",
+      "name": "الاذاعه",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "وجه ?(.*)$",
+          "command": [
+            "وجه",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "حول ?(.*)$",
+          "command": [
+            "حول",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "توجيه?(.*)$",
+          "command": [
+            "توجيه",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الاذكار.py",
+      "name": "الاذكار",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "اذكار الصباح",
+          "command": [
+            "اذكار الصباح",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اذكار المساء$",
+          "command": [
+            "اذكار المساء",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "احاديث$",
+          "command": [
+            "احاديث",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اذكار الاستيقاظ$",
+          "command": [
+            "اذكار الاستيقاظ",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اذكار النوم$",
+          "command": [
+            "اذكار النوم",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اذكار الصلاة$",
+          "command": [
+            "اذكار الصلاة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الاذكار$",
+          "command": [
+            "اوامر الاذكار",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الانتحال.py",
+      "name": "الانتحال",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "انتحال(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "اعادة$",
+          "command": [
+            "اعادة",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "انتحال_الدردشه",
+          "command": null
+        },
+        {
+          "pattern": "اعادة_الدردشه",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الاوامر.py",
+      "name": "الاوامر",
+      "exec_ok": true,
+      "handlers_ar_cmd": 23,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "الاوامر(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "م1$",
+          "command": [
+            "م1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م2$",
+          "command": [
+            "م2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م3$",
+          "command": [
+            "م3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م4$",
+          "command": [
+            "م4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م5$",
+          "command": [
+            "م5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م6$",
+          "command": [
+            "م6",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م7$",
+          "command": [
+            "م7",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م8$",
+          "command": [
+            "م8",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م9$",
+          "command": [
+            "م9",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م10$",
+          "command": [
+            "م10",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م11$",
+          "command": [
+            "م11",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م12$",
+          "command": [
+            "م12",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م13$",
+          "command": [
+            "م13",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م14$",
+          "command": [
+            "م14",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م15$",
+          "command": [
+            "م15",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م16$",
+          "command": [
+            "م16",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م18$",
+          "command": [
+            "م18",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م19",
+          "command": [
+            "م19",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م20$",
+          "command": [
+            "م20",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م21$",
+          "command": [
+            "م21",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م22$",
+          "command": [
+            "م22",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "م23$",
+          "command": [
+            "م23",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "البروفايل.py",
+      "name": "البروفايل",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "وضع بايو (.*)",
+          "command": [
+            "وضع بايو",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "وضع اسم (?!البوت$)(.*)",
+          "command": [
+            "وضع اسم",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "وضع صورة$",
+          "command": [
+            "وضع صورة",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "وضع معرف (.*)",
+          "command": [
+            "وضع معرف",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الحساب$",
+          "command": [
+            "الحساب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "حذف صوره ?(.*)",
+          "command": [
+            "حذف صوره",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "انشائي$",
+          "command": [
+            "انشائي",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التثبيت.py",
+      "name": "التثبيت",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تثبيت( بالاشعار|$)",
+          "command": [
+            "تثبيت",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "الغاء التثبيت( للكل|$)",
+          "command": [
+            "الغاء التثبيت",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "الاحداث( -ر)?(?: |$)(\\d*)?",
+          "command": [
+            "الأحداث",
+            "admin"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التجميع.py",
+      "name": "التجميع",
+      "exec_ok": true,
+      "handlers_ar_cmd": 8,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 14,
+      "on_patterns": [
+        {
+          "pattern": "(تجميع المليار|تجميع مليار)",
+          "command": null
+        },
+        {
+          "pattern": "(ايقاف التجميع|ايقاف تجميع)",
+          "command": null
+        },
+        {
+          "pattern": "(تجميع تيرمكس|تجميع T3rmx|تجميع الجوكر|تجميع جوكر)",
+          "command": null
+        },
+        {
+          "pattern": "(تجميع العقاب|تجميع عقاب)",
+          "command": null
+        },
+        {
+          "pattern": "(تجميع المليون|تجميع مليون)",
+          "command": null
+        },
+        {
+          "pattern": "(تجميع العرب|تجميع عرب)",
+          "command": null
+        },
+        {
+          "pattern": "تجميع دعمكم",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "راتب وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف راتب وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "بخشيش وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف بخشيش وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "سرقة وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف سرقة وعد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "استثمار وعد",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف استثمار وعد",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التحكم.py",
+      "name": "التحكم",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "sudo (on|off)$",
+          "command": [
+            "sudo",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "addsudo(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "addsudo",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "delsudo(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "delsudo",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "vsudo$",
+          "command": [
+            "vsudo",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "addscmd(s)?(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "addscmd",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "rmscmd(s)?(?:\\s|$)([\\s\\S]*)?",
+          "command": [
+            "rmscmd",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "vscmds( -d)?$",
+          "command": [
+            "vscmds",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التخزين.py",
+      "name": "التخزين",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "خزن(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "خزن",
+            "البوت"
+          ]
+        },
+        {
+          "pattern": "تفعيل التخزين$",
+          "command": [
+            "تفعيل التخزين",
+            "البوت"
+          ]
+        },
+        {
+          "pattern": "تعطيل التخزين$",
+          "command": [
+            "تعطيل التخزين",
+            "البوت"
+          ]
+        },
+        {
+          "pattern": "تخزين الخاص (تفعيل|تعطيل)$",
+          "command": [
+            "تخزين الخاص",
+            "البوت"
+          ]
+        },
+        {
+          "pattern": "تخزين الكروبات (تفعيل|تعطيل)$",
+          "command": [
+            "تخزين الكروبات",
+            "البوت"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التخصيص.py",
+      "name": "التخصيص",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "جلب (PRIVATE_GROUP_BOT_API_ID|PM_LOGGER_GROUP_ID|لون\\ الصوره\\ الوقتيه|MAX_FLOOD_IN_PMS|aljoker_message|digitalpiccolor|ALIVE_TEMPLATE|لون\\ صوره\\ وقتيه|اشتراك\\ الكروب|زخرفة\\ الارقام|زخرفه\\ الارقام|عدد\\ التحذيرات|كليشة\\ الحماية|كليشة\\ الحمايه|كليشه\\ الحماية|كليشه\\ الحمايه|pmpermit_pic|pmpermit_txt|اشتراك\\ الخاص|ايموجي\\ الفحص|صورة\\ الحماية|صورة\\ الحمايه|صوره\\ الحماية|صوره\\ الحمايه|ALIVE_EMOJI|DEFAULT_BIO|اشتراك\\ كروب|علامة\\ الاسم|كليشة\\ البوت|كليشة\\ الحظر|كليشة\\ الخاص|كليشة\\ الفحص|كليشه\\ البوت|كليشه\\ الحظر|كليشه\\ الخاص|كليشه\\ الفحص|ALIVE_TEXT|START_TEXT|اشتراك\\ خاص|صورة\\ البنك|صورة\\ الفحص|صوره\\ البنك|صوره\\ الفحص|لون\\ الوقتي|ALIVE_PIC|الاشعارات|امر\\ النشر|رمز\\ الاسم|كليشة\\ فحص|كليشه\\ فحص|MUKRR_ET|PING_PIC|PM_BLOCK|TIME_JEP|لون\\ وقتي|نص\\ الفحص|PM_TEXT|pmblock|اشعارات|التخزين|امر\\ نشر|PM_PIC|البايو|JP_FN|gchan|pchan|تخزين|بايو|لون)$",
+          "command": null
+        },
+        {
+          "pattern": "اضف (PRIVATE_GROUP_BOT_API_ID|PM_LOGGER_GROUP_ID|لون\\ الصوره\\ الوقتيه|MAX_FLOOD_IN_PMS|aljoker_message|digitalpiccolor|ALIVE_TEMPLATE|لون\\ صوره\\ وقتيه|اشتراك\\ الكروب|زخرفة\\ الارقام|زخرفه\\ الارقام|عدد\\ التحذيرات|كليشة\\ الحماية|كليشة\\ الحمايه|كليشه\\ الحماية|كليشه\\ الحمايه|pmpermit_pic|pmpermit_txt|اشتراك\\ الخاص|ايموجي\\ الفحص|صورة\\ الحماية|صورة\\ الحمايه|صوره\\ الحماية|صوره\\ الحمايه|ALIVE_EMOJI|DEFAULT_BIO|اشتراك\\ كروب|علامة\\ الاسم|كليشة\\ البوت|كليشة\\ الحظر|كليشة\\ الخاص|كليشة\\ الفحص|كليشه\\ البوت|كليشه\\ الحظر|كليشه\\ الخاص|كليشه\\ الفحص|ALIVE_TEXT|START_TEXT|اشتراك\\ خاص|صورة\\ البنك|صورة\\ الفحص|صوره\\ البنك|صوره\\ الفحص|لون\\ الوقتي|ALIVE_PIC|الاشعارات|امر\\ النشر|رمز\\ الاسم|كليشة\\ فحص|كليشه\\ فحص|MUKRR_ET|PING_PIC|PM_BLOCK|TIME_JEP|لون\\ وقتي|نص\\ الفحص|PM_TEXT|pmblock|اشعارات|التخزين|امر\\ نشر|PM_PIC|البايو|JP_FN|gchan|pchan|تخزين|بايو|لون)$",
+          "command": null
+        },
+        {
+          "pattern": "حذف (PRIVATE_GROUP_BOT_API_ID|PM_LOGGER_GROUP_ID|لون\\ الصوره\\ الوقتيه|MAX_FLOOD_IN_PMS|aljoker_message|digitalpiccolor|ALIVE_TEMPLATE|لون\\ صوره\\ وقتيه|اشتراك\\ الكروب|زخرفة\\ الارقام|زخرفه\\ الارقام|عدد\\ التحذيرات|كليشة\\ الحماية|كليشة\\ الحمايه|كليشه\\ الحماية|كليشه\\ الحمايه|pmpermit_pic|pmpermit_txt|اشتراك\\ الخاص|ايموجي\\ الفحص|صورة\\ الحماية|صورة\\ الحمايه|صوره\\ الحماية|صوره\\ الحمايه|ALIVE_EMOJI|DEFAULT_BIO|اشتراك\\ كروب|علامة\\ الاسم|كليشة\\ البوت|كليشة\\ الحظر|كليشة\\ الخاص|كليشة\\ الفحص|كليشه\\ البوت|كليشه\\ الحظر|كليشه\\ الخاص|كليشه\\ الفحص|ALIVE_TEXT|START_TEXT|اشتراك\\ خاص|صورة\\ البنك|صورة\\ الفحص|صوره\\ البنك|صوره\\ الفحص|لون\\ الوقتي|ALIVE_PIC|الاشعارات|امر\\ النشر|رمز\\ الاسم|كليشة\\ فحص|كليشه\\ فحص|MUKRR_ET|PING_PIC|PM_BLOCK|TIME_JEP|لون\\ وقتي|نص\\ الفحص|PM_TEXT|pmblock|اشعارات|التخزين|امر\\ نشر|PM_PIC|البايو|JP_FN|gchan|pchan|تخزين|بايو|لون)$",
+          "command": null
+        },
+        {
+          "pattern": "اضف صورة (الفحص|فحص) ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "اضف صورة (البنك|بنك) ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "اضف صورة (الحماية|الحمايه|حماية|حمايه) ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "اضف صورة (الخاص|خاص) ?(.*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الترجمه.py",
+      "name": "الترجمه",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ترجمة ([\\s\\S]*)",
+          "command": [
+            "ترجمة",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "(الترجمة الفورية|الترجمه الفوريه|ايقاف الترجمة|ايقاف الترجمه)",
+          "command": null
+        },
+        {
+          "pattern": "لغة الترجمة",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الترحيب.py",
+      "name": "الترحيب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ترحيب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "ترحيب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "حذف الترحيب$",
+          "command": [
+            "حذف الترحيب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الترحيب$",
+          "command": [
+            "الترحيب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الترحيب (تشغيل|ايقاف)$",
+          "command": [
+            "cleanwelcome",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الترحيب2.py",
+      "name": "الترحيب2",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 3,
+      "on_patterns": [
+        {
+          "pattern": "رحب(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "حذف رحب(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "لستة الترحيب الخاص$",
+          "command": [
+            "لستة الترحيب خاص",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التقليد.py",
+      "name": "التقليد",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تقليد$",
+          "command": [
+            "تقليد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مسح المقلدهم",
+          "command": [
+            "مسح المقلدهم",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "الغاء التقليد( -a)?",
+          "command": [
+            "الغاء التقليد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "المقلدهم( -a)?$",
+          "command": [
+            "المقلدهم",
+            "fun"
+          ]
+        },
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التكرار.py",
+      "name": "التكرار",
+      "exec_ok": true,
+      "handlers_ar_cmd": 9,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [
+        {
+          "pattern": "مكرر",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "كرر (.*)",
+          "command": null
+        },
+        {
+          "pattern": "تكرار الملصق$",
+          "command": null
+        },
+        {
+          "pattern": "سبام (.*)",
+          "command": null
+        },
+        {
+          "pattern": "وسبام (.*)",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف التكرار ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "نشر",
+          "command": null
+        },
+        {
+          "pattern": "نشر_كروبات",
+          "command": null
+        },
+        {
+          "pattern": "سوبر",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف (النشر|نشر)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التمبلر.py",
+      "name": "التمبلر",
+      "exec_ok": true,
+      "handlers_ar_cmd": 22,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "م17$",
+          "command": [
+            "م17",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "الزغرفة$",
+          "command": [
+            "الزغرفة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اسماء تمبلر$",
+          "command": [
+            "اسماء تمبلر",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "البايو$",
+          "command": [
+            "البايو",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "الاختصارات$",
+          "command": [
+            "الاختصارات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بايو اجنبي$",
+          "command": [
+            "بايو اجنبي",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بايو عربي$",
+          "command": [
+            "بايو عربي",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "المتحركات$",
+          "command": [
+            "المتحركات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "متحركات ساد$",
+          "command": [
+            "متحركات ساد",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "متحركات كيوت$",
+          "command": [
+            "متحركات كيوت",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اشهر مزغرفة$",
+          "command": [
+            "اشهر مزغرفة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اسماء عربية$",
+          "command": [
+            "اسماء عربية",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "شباب1$",
+          "command": [
+            "شباب1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "شباب2$",
+          "command": [
+            "شباب2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بنات1$",
+          "command": [
+            "بنات1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بنات2$",
+          "command": [
+            "بنات2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "قنوات$",
+          "command": [
+            "قنوات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اختصارات1$",
+          "command": [
+            "اختصارات1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اختصارات2$",
+          "command": [
+            "اختصارات2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اختصارات3$",
+          "command": [
+            "اختصارات3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اختصارات4$",
+          "command": [
+            "اختصارات4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اختصارات5$",
+          "command": [
+            "اختصارات5",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "التنظيف.py",
+      "name": "التنظيف",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "حذف رسائلي$",
+          "command": [
+            "حذف رسائلي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "مسح(\\s*| \\d+)$",
+          "command": [
+            "مسح",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "مسح رسائلي$",
+          "command": [
+            "مسح رسائلي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "تنظيف(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تنظيف",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الثكيل.py",
+      "name": "الثكيل",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 6,
+      "on_patterns": [
+        {
+          "pattern": "مود التكبر (\\d+)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الحاسبة.py",
+      "name": "الحاسبة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 4,
+      "on_patterns": [
+        {
+          "pattern": "(?:حاسبة|حساب)(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الحماية.py",
+      "name": "الحماية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 9,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 5,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "الحماية (تشغيل|تعطيل)$",
+          "command": null
+        },
+        {
+          "pattern": "(س|سماح)(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "(ر|رفض)(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "بلوك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "الخاص بلوك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "انبلوك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "المسموح لهم$",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الخطوط.py",
+      "name": "الخطوط",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 4,
+      "on_patterns": [
+        {
+          "pattern": "(خط الغامق|خط غامق)",
+          "command": null
+        },
+        {
+          "pattern": "(خط المشطوب|خط مشطوب)",
+          "command": null
+        },
+        {
+          "pattern": "(خط رمز|خط الرمز)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الردود.py",
+      "name": "الردود",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "رد ([\\s\\S]*)",
+          "command": [
+            "رد",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الردود$",
+          "command": [
+            "الردود",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "حذف رد ([\\s\\S]*)",
+          "command": [
+            "حذف رد",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "حذف الردود$",
+          "command": [
+            "حذف الردود",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "السجلات.py",
+      "name": "السجلات",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 3,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "الاشعارات تفعيل$",
+          "command": null
+        },
+        {
+          "pattern": "المجلد$",
+          "command": null
+        },
+        {
+          "pattern": "النسخة الاحتياطية$",
+          "command": null
+        },
+        {
+          "pattern": "استعادة النسخة(?:\\s+(\\d+))?$",
+          "command": null
+        },
+        {
+          "pattern": "حذف النسخة(?:\\s+(\\d+))?$",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الصلاة.py",
+      "name": "الصلاة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "صلاة(?: |$)(.*)",
+          "command": [
+            "صلاة",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الصلاحيات.py",
+      "name": "الصلاحيات",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "قفل (.*)",
+          "command": [
+            "قفل",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "فتح (.*)",
+          "command": [
+            "فتح",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "الصلاحيات$",
+          "command": [
+            "الصلاحيات",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "plock (.*)",
+          "command": [
+            "plock",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "punlock (.*)",
+          "command": [
+            "punlock",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "uperm(?: |$)(.*)",
+          "command": [
+            "uperm",
+            "admin"
+          ]
+        },
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الصورة.py",
+      "name": "الصورة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "صورة(?: |$)(.*)",
+          "command": [
+            "صورة",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الصيد.py",
+      "name": "الصيد",
+      "exec_ok": true,
+      "handlers_ar_cmd": 20,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "(الصيد|التثبيت)",
+          "command": null
+        },
+        {
+          "pattern": "(اوامر المخصص|المخصص)",
+          "command": null
+        },
+        {
+          "pattern": "اوامر الصيد",
+          "command": null
+        },
+        {
+          "pattern": "صيد$",
+          "command": null
+        },
+        {
+          "pattern": "اوامر التثبيت",
+          "command": null
+        },
+        {
+          "pattern": "(النوع|الانواع)",
+          "command": null
+        },
+        {
+          "pattern": "مخصص (.*)",
+          "command": null
+        },
+        {
+          "pattern": "صيد (.*)",
+          "command": null
+        },
+        {
+          "pattern": "تثبيت (.*)",
+          "command": null
+        },
+        {
+          "pattern": "تثبيت_قناة (.*)",
+          "command": null
+        },
+        {
+          "pattern": "تثبيت_حساب (.*)",
+          "command": null
+        },
+        {
+          "pattern": "تثبيت_بوت (.*)",
+          "command": null
+        },
+        {
+          "pattern": "حالة مخصص",
+          "command": null
+        },
+        {
+          "pattern": "حالة الصيد",
+          "command": null
+        },
+        {
+          "pattern": "حالة تثبيت_القناة",
+          "command": null
+        },
+        {
+          "pattern": "حالة تثبيت_الحساب",
+          "command": null
+        },
+        {
+          "pattern": "حالة تثبيت_البوت",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف تثبيت_القناة",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف تثبيت_الحساب",
+          "command": null
+        },
+        {
+          "pattern": "ايقاف تثبيت_البوت",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الصيغ.py",
+      "name": "الصيغ",
+      "exec_ok": true,
+      "handlers_ar_cmd": 8,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "حفظ_المحتوى (.+)",
+          "command": [
+            "حفظ_المحتوى",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "تحويل صورة$",
+          "command": [
+            "تحويل صورة",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "الغاء سيف$",
+          "command": [
+            "الغاء سيف",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "سيف(?: |$)(.*) (\\d+)",
+          "command": [
+            "سيف",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "تحويل ملصق$",
+          "command": [
+            "تحويل ملصق",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "تحويل (mp3|voice)$",
+          "command": [
+            "تحويل",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "تحويل متحركة ?([0-9.]+)?$",
+          "command": [
+            "تحويل متحركة",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "بنتيرست (.+)",
+          "command": [
+            "بنتيرست",
+            "misc"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الفارات.py",
+      "name": "الفارات",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "وضع (توقيت|لون وقتي|اللون الوقتي|رمز الاسم|تحكم|التحكم|البايو|النبذة|بايو|امر نشر|امر النشر|مكرر|القروب|الكروب|كروب|صورة القروب|صورة الكروب|الصورة|الصوره|صورة|اللون|لون|زخرفة الارقام|زخرفه الارقام|زخرفة الصورة|اسم البوت|كروب التخزين|كروب الحفظ)$",
+          "command": null
+        },
+        {
+          "pattern": "محو (.*)",
+          "command": null
+        },
+        {
+          "pattern": "وقت(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "زخرفة الصورة(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "ميوزك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "استخدامي$",
+          "command": null
+        },
+        {
+          "pattern": "لوك$",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الكتم.py",
+      "name": "الكتم",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "كتم(?:_مؤقت)?(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "(الغاء الكتم|الغاء كتم)(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "قائمة المكتومين",
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "المطور.py",
+      "name": "المطور",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "المطور$",
+          "command": [
+            "المطور",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "sec( -a)?(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "sec",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "تقييد البوت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تقييد البوت",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "اعادة تشغيل$",
+          "command": [
+            "اعادة تشغيل",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الملصقات.py",
+      "name": "الملصقات",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "حزمة",
+          "command": null
+        },
+        {
+          "pattern": "حزمه",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "ملصق(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "ملصق",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "معلومات_الملصق$",
+          "command": [
+            "معلومات_الملصق",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "الملصقات ?([\\s\\S]*)",
+          "command": [
+            "الملصقات",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الموقع.py",
+      "name": "الموقع",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "موقع ([\\s\\S]*)",
+          "command": [
+            "موقع",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الوقت.py",
+      "name": "الوقت",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "توقيت(?:\\s|$)([\\s\\S]*)(?<![0-9])(?: |$)([0-9]+)?",
+          "command": [
+            "توقيت",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الوقت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الوقت",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الوقتي.py",
+      "name": "الوقتي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 5,
+      "on_patterns": [
+        {
+          "pattern": "الصورة الوقتية(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "كروب وقتي",
+          "command": null
+        },
+        {
+          "pattern": "كروب صورة وقتي",
+          "command": null
+        },
+        {
+          "pattern": "اسم وقتي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "بايو وقتي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "انهاء ([\\s\\S]*)",
+          "command": [
+            "انهاء",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "الوهمي.py",
+      "name": "الوهمي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 12,
+      "on_patterns": [
+        {
+          "pattern": "كتابة(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "صوتية(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "فيد(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "لعبة(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "الرابط$",
+          "command": null
+        },
+        {
+          "pattern": "للكل تاك$",
+          "command": null
+        },
+        {
+          "pattern": "سبونج",
+          "command": null
+        },
+        {
+          "pattern": "كلب",
+          "command": null
+        },
+        {
+          "pattern": "ذئب",
+          "command": null
+        },
+        {
+          "pattern": "فيل",
+          "command": null
+        },
+        {
+          "pattern": "هومر",
+          "command": null
+        },
+        {
+          "pattern": "بك",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "امونغ اس.py",
+      "name": "امونغ اس",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "من القاتل(|بريء) ([\\s\\S]*)",
+          "command": [
+            "من القاتل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "القاتل(|بريء) ([\\s\\S]*)",
+          "command": [
+            "القاتل",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اوامر الادمن الوقتية.py",
+      "name": "اوامر الادمن الوقتية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تقييد_مؤقت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تقييد_مؤقت",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "حظر_مؤقت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "حظر_مؤقت",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "تقييد(?!\\s*البوت)(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تقييد",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "الغاء تقييد(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الغاء تقييد",
+            "admin"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اوامر التشغيل.py",
+      "name": "اوامر التشغيل",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "اعادة تشغيل كاملة$",
+          "command": [
+            "اعادة تشغيل كاملة",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "اطفاء$",
+          "command": [
+            "اطفاء",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "التحديثات (تشغيل|ايقاف)$",
+          "command": [
+            "التحديثات",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اوامر الكروب.py",
+      "name": "اوامر الكروب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 24,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 5,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ارسل(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "اطردني$",
+          "command": [
+            "اطردني",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "تفليش بالطرد$",
+          "command": [
+            "تفليش بالطرد",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "تفليش$",
+          "command": [
+            "تفليش",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "حذف المحظورين$",
+          "command": [
+            "حذف المحظورين",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "المحذوفين ?([\\s\\S]*)",
+          "command": [
+            "المحذوفين",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "حظر_الكل(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "كتم_الكل(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "طرد_الكل(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "الغاء التفليش",
+          "command": null
+        },
+        {
+          "pattern": "احصائيات الاعضاء ?([\\s\\S]*)",
+          "command": [
+            "احصائيات الاعضاء",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "مغادرة الكروبات",
+          "command": null
+        },
+        {
+          "pattern": "مغادرة القنوات",
+          "command": null
+        },
+        {
+          "pattern": "تصفية الخاص",
+          "command": null
+        },
+        {
+          "pattern": "تصفية البوتات",
+          "command": null
+        },
+        {
+          "pattern": "ذكاء(.*)",
+          "command": null
+        },
+        {
+          "pattern": "الذكاء تفعيل",
+          "command": null
+        },
+        {
+          "pattern": "الذكاء تعطيل",
+          "command": null
+        },
+        {
+          "pattern": "المميز تفعيل",
+          "command": null
+        },
+        {
+          "pattern": "المميز تعطيل",
+          "command": null
+        },
+        {
+          "pattern": "منع_التفليش",
+          "command": null
+        },
+        {
+          "pattern": "سماح_التفليش",
+          "command": null
+        },
+        {
+          "pattern": "النشر تعطيل",
+          "command": null
+        },
+        {
+          "pattern": "النشر تفعيل",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اوامر المنع.py",
+      "name": "اوامر المنع",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "منع(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "منع",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "الغاء منع(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الغاء منع",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "قائمة المنع$",
+          "command": [
+            "قائمة المنع",
+            "admin"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "اوامري.py",
+      "name": "اوامري",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 14,
+      "on_patterns": [
+        {
+          "pattern": "اوامري",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "بنك.py",
+      "name": "بنك",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "(فلوسي|اموالي) ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "(بنكي|مصرفي) ?(.*)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "tdata",
+          "command": null
+        },
+        {
+          "pattern": "توب الفلوس(.*)",
+          "command": null
+        },
+        {
+          "pattern": "مسح حسابي(.*)",
+          "command": null
+        },
+        {
+          "pattern": "انشاء حساب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "انشاء حساب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "اسرق(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "اسرق",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "انشاء حساب (.*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تاريخ اسماء.py",
+      "name": "تاريخ اسماء",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تاريخ(معرفات)?(?: |$)(.*)",
+          "command": [
+            "تاريخ",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تحديث.py",
+      "name": "تحديث",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تحديث(?:\\s+(.*))?$",
+          "command": [
+            "تحديث",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تحذير.py",
+      "name": "تحذير",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تحذير(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تحذير",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "التحذيرات",
+          "command": [
+            "التحذيرات",
+            "admin"
+          ]
+        },
+        {
+          "pattern": "ح(ذف) ?التحذير$",
+          "command": [
+            "حذف التحذير",
+            "admin"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تحشيش .py",
+      "name": "تحشيش ",
+      "exec_ok": true,
+      "handlers_ar_cmd": 9,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "نسبة الحب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الحب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الانوثة(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الانوثة",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الغباء(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الغباء",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الكذب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الكذب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الذكاء(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الذكاء",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الشذوذ(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الشذوذ",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الدياثه(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الدياثه",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الخيانه(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الخيانه",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "نسبة الجمال(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نسبة الجمال",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تحشيش.py",
+      "name": "تحشيش",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 29,
+      "on_patterns": [
+        {
+          "pattern": "رفع مرتي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع جلب(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع تاج(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع قرد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع بكلبي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع مطي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع زوجي(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع زاحف(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع كحبة(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع فرخ(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع حاته(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع هايشة(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع صاك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "سيد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع ايجة(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع زبال(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع كواد(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع ديوث(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع مميز(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع ادمن(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع منشئ(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع مالك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع مجنب(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع وصخ(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "رفع بقره(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "زواج(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "طلاك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "همسه(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "رزله(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "رزله",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "مصه(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "مصه",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ترجمة صوتية.py",
+      "name": "ترجمة صوتية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "test(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "تكلم(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية1.py",
+      "name": "تسلية1",
+      "exec_ok": true,
+      "handlers_ar_cmd": 10,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "غبي$",
+          "command": [
+            "غبي",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "القنابل$",
+          "command": [
+            "القنابل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "اتصل$",
+          "command": [
+            "اتصل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قتل$",
+          "command": [
+            "قتل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "شنو$",
+          "command": [
+            "شنو",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "طوبة$",
+          "command": [
+            "طوبة",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مربعات$",
+          "command": [
+            "مربعات",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "حلويات$",
+          "command": [
+            "حلويات",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "نار$",
+          "command": [
+            "نار",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "شحن$",
+          "command": [
+            "شحن",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية2.py",
+      "name": "تسلية2",
+      "exec_ok": true,
+      "handlers_ar_cmd": 11,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "افكر$",
+          "command": [
+            "افكر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "متت$",
+          "command": [
+            "متت",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "ضايج$",
+          "command": [
+            "ضايج",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "ساعه$",
+          "command": [
+            "ساعه",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مح$",
+          "command": [
+            "مح",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قلب$",
+          "command": [
+            "قلب",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "جيم$",
+          "command": [
+            "جيم",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "الارض$",
+          "command": [
+            "الارض",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قمر$",
+          "command": [
+            "قمر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "اقمار$",
+          "command": [
+            "اقمار",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قمور$",
+          "command": [
+            "قمور",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية3.py",
+      "name": "تسلية3",
+      "exec_ok": true,
+      "handlers_ar_cmd": 11,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "نجمه$",
+          "command": [
+            "نجمه",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مكعبات$",
+          "command": [
+            "مكعبات",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مطر$",
+          "command": [
+            "مطر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "deploy$",
+          "command": [
+            "deploy",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "تفريغ(?: |$)(.*)",
+          "command": [
+            "تفريغ",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "فليم$",
+          "command": [
+            "فليم",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "احبك$",
+          "command": [
+            "احبك",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "طائره$",
+          "command": [
+            "طائره",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "شرطه$",
+          "command": [
+            "شرطه",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "jio$",
+          "command": [
+            "jio",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "النضام الشمسي$",
+          "command": [
+            "النضام الشمسي",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية4.py",
+      "name": "تسلية4",
+      "exec_ok": true,
+      "handlers_ar_cmd": 11,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "قاتل(?: |$)(.*)",
+          "command": [
+            "قاتل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "عين$",
+          "command": [
+            "عين",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "افكرر$",
+          "command": [
+            "افكرر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "افعى$",
+          "command": [
+            "افعى",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "رجل$",
+          "command": [
+            "رجل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مايكرو$",
+          "command": [
+            "مايكرو",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "فايروس$",
+          "command": [
+            "فايروس",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قطار$",
+          "command": [
+            "قطار",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "نيكول$",
+          "command": [
+            "نيكول",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "موسيقى$",
+          "command": [
+            "موسيقى",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "رسم$",
+          "command": [
+            "رسم",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية5.py",
+      "name": "تسلية5",
+      "exec_ok": true,
+      "handlers_ar_cmd": 12,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تحميل$",
+          "command": [
+            "تحميل",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مربع$",
+          "command": [
+            "مربع",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "up$",
+          "command": [
+            "up",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "دائره$",
+          "command": [
+            "دائره",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قلب سريع$",
+          "command": [
+            "قلب سريع",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "انيم$",
+          "command": [
+            "انيم",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "بشره$",
+          "command": [
+            "بشره",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قرد$",
+          "command": [
+            "قرد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "herber$",
+          "command": [
+            "herber",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "يد$",
+          "command": [
+            "يد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "العد التنازلي$",
+          "command": [
+            "العد التنازلي",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "قلوب$",
+          "command": [
+            "قلوب",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية6.py",
+      "name": "تسلية6",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ترامب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "ترامب",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "مودي(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "مودي",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "بنر(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "بنر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "كانا(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "كانا",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "تويت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تويت",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية7.py",
+      "name": "تسلية7",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تراش$",
+          "command": [
+            "تراش",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "تهديد$",
+          "command": [
+            "تهديد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "فخ(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "فخ",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "بورن(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "بورن",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تسلية8.py",
+      "name": "تسلية8",
+      "exec_ok": true,
+      "handlers_ar_cmd": 6,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "نص(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نص",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "ستيكر ?(?:(.*?) ?; )?([\\s\\S]*)",
+          "command": [
+            "ستيكر",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "هونك(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "هونك",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "تغريد(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تغريد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "دوغي(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "دوغي",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "غلاكس(|ر)(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "غلاكس",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تشكيل.py",
+      "name": "تشكيل",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تشكيل(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تشكيل",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تطبيق.py",
+      "name": "تطبيق",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "app ([\\s\\S]*)",
+          "command": [
+            "app",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تفرعات الاوامر.py",
+      "name": "تفرعات الاوامر",
+      "exec_ok": true,
+      "handlers_ar_cmd": 69,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "اوامر الحظر$",
+          "command": [
+            "اوامر الحظر ",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الكتم$",
+          "command": [
+            "اوامر الكتم ",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر تثبيت الرسائل$",
+          "command": [
+            "اوامر تثبيت الرسائل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الاشراف$",
+          "command": [
+            "اوامر الاشراف",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التفليش$",
+          "command": [
+            "اوامر التفليش",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر المحذوفين$",
+          "command": [
+            "اوامر المحذوفين",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الكروب$",
+          "command": [
+            "اوامر الكروب",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الترحيب$",
+          "command": [
+            "اوامر الترحيب",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الردود$",
+          "command": [
+            "اوامر الردود",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الحماية$",
+          "command": [
+            "اوامر الحماية",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التلكراف$",
+          "command": [
+            "اوامر التلكراف",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الانتحال$",
+          "command": [
+            "اوامر الانتحال",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التقليد$",
+          "command": [
+            "اوامر التقليد",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر المنشن$",
+          "command": [
+            "اوامر المنشن",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التحميل$",
+          "command": [
+            "اوامر التحميل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الترجمة$",
+          "command": [
+            "اوامر الترجمة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر النطق$",
+          "command": [
+            "اوامر النطق",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر القفل$",
+          "command": [
+            "اوامر القفل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الفتح$",
+          "command": [
+            "اوامر الفتح",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر المنع$",
+          "command": [
+            "اوامر المنع",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 1$",
+          "command": [
+            "تسلية 1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 2$",
+          "command": [
+            "تسلية 2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 3$",
+          "command": [
+            "تسلية 3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 4$",
+          "command": [
+            "تسلية 4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 5$",
+          "command": [
+            "تسلية 5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 6$",
+          "command": [
+            "تسلية 6",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 7$",
+          "command": [
+            "تسلية 7",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "تسلية 8$",
+          "command": [
+            "تسلية 8",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الملصقات$",
+          "command": [
+            "اوامر الملصقات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التكرار$",
+          "command": [
+            "اوامر التكرار",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر السبام$",
+          "command": [
+            "اوامر السبام",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التنظيف$",
+          "command": [
+            "اوامر التنظيف",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر المسح$",
+          "command": [
+            "اوامر المسح",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الوقت والتاريخ$",
+          "command": [
+            "اوامر الوقت والتاريخ",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر كورونا$",
+          "command": [
+            "اوامر كورونا",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الصلاة$",
+          "command": [
+            "اوامر الصلاة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر مساعدة$",
+          "command": [
+            "اوامر مساعدة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "فارغ $",
+          "command": [
+            "فارغ ",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الروابط$",
+          "command": [
+            "اوامر الروابط",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التحذيرات$",
+          "command": [
+            "اوامر التحذيرات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر اللستة$",
+          "command": [
+            "اوامر اللستة",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الملكية$",
+          "command": [
+            "اوامر الملكية",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر السليب$",
+          "command": [
+            "اوامر السليب",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الاسم$",
+          "command": [
+            "اوامر الاسم",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر البايو$",
+          "command": [
+            "اوامر البايو",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الكروب الوقتي$",
+          "command": [
+            "اوامر الكروب الوقتي",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التشغيل$",
+          "command": [
+            "اوامر التشغيل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الاطفاء$",
+          "command": [
+            "اوامر الاطفاء",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الكشف$",
+          "command": [
+            "اوامر الكشف",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر كوكل$",
+          "command": [
+            "اوامر كوكل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الاذاعه$",
+          "command": [
+            "اوامر الاذاعه",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "امر الصورة الذاتية$",
+          "command": [
+            " امر الصورة الذاتية",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التسلية$",
+          "command": [
+            "اوامر التسلية",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التحشيش$",
+          "command": [
+            "اوامر التحشيش",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التحويل$",
+          "command": [
+            "اوامر التحويل",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الجهات$",
+          "command": [
+            "اوامر الجهات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الحساب$",
+          "command": [
+            "اوامر الحساب",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الترفيه$",
+          "command": [
+            "اوامر الترفيه",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات ميمز$",
+          "command": [
+            "بصمات ميمز",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات ميمز2$",
+          "command": [
+            "بصمات ميمز2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات ميمز3$",
+          "command": [
+            "بصمات ميمز3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات ميمز4$",
+          "command": [
+            "بصمات ميمز4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات ميمز5$",
+          "command": [
+            "بصمات ميمز5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الفارات",
+          "command": [
+            "اوامر الفارات",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر الوهمي",
+          "command": [
+            "اوامر الوهمي",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "بصمات انمي$",
+          "command": [
+            "بصمات انمي",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التجميع$",
+          "command": [
+            "اوامر التجميع",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر التخصيص$",
+          "command": [
+            "اوامر التخصيص",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "اوامر وعد$",
+          "command": [
+            "اوامر وعد",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تلكراف.py",
+      "name": "تلكراف",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "(ت(ل)?ك(راف)?) ?(m|t|ميديا|نص)(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تلكراف",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تنصيب.py",
+      "name": "تنصيب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تنصيب$",
+          "command": [
+            "تنصيب",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تهكير.py",
+      "name": "تهكير",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تهكير$",
+          "command": [
+            "تهكير",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "تهكير2$",
+          "command": [
+            "تهكير2",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "تيكتوك.py",
+      "name": "تيكتوك",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تك(?:\\s+|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ذاتية.py",
+      "name": "ذاتية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 4,
+      "on_patterns": [
+        {
+          "pattern": "(جلب الصورة|جلب الصوره|ذاتيه|ذاتية)$",
+          "command": null
+        },
+        {
+          "pattern": "(الذاتية تشغيل|ذاتية تشغيل)",
+          "command": null
+        },
+        {
+          "pattern": "(الذاتية تعطيل|ذاتية تعطيل)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "رسالة موقوته.py",
+      "name": "رسالة موقوته",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "مؤقت (\\d*) ([\\s\\S]*)",
+          "command": [
+            "مؤقت",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "رسالة.py",
+      "name": "رسالة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "رسالة(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "رسالة",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "ازالة التوجيه",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "زغرفة.py",
+      "name": "زغرفة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 11,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "زغرفة1(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة2(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة3(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة4(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة5(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة6(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة6",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة7(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة7",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة8(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة8",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة9(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة9",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة10(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة10",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "زغرفة0(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "زغرفة0",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "سرعة النت.py",
+      "name": "سرعة النت",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "سرعة النت(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "سرعة النت",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "سي ام دي.py",
+      "name": "سي ام دي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "جد بكج (.*)",
+          "command": [
+            "جد بكج",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "تنصيب بلجن$",
+          "command": [
+            "تنصيب بلجن",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "الغاء التنصيب (.*)",
+          "command": [
+            "الغاء التنصيب",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "صور.py",
+      "name": "صور",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "صور(?: |$)(\\d*)? ?([\\s\\S]*)",
+          "command": [
+            "صور",
+            "misc"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ضع تكرار.py",
+      "name": "ضع تكرار",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "ضع تكرار(?: |$)(.*)",
+          "command": [
+            "ضع تكرار",
+            "admin"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "طقس.py",
+      "name": "طقس",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "الطقس(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الطقس",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "فايروس كورونا.py",
+      "name": "فايروس كورونا",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "كورونا(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "كورونا",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "فحص.py",
+      "name": "فحص",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "فحص(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "فلم.py",
+      "name": "فلم",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "فلم",
+          "command": null
+        },
+        {
+          "pattern": "مسلسل",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "كشف.py",
+      "name": "كشف",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "كشف(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "كشف",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "ايدي(?: |$)(.*)",
+          "command": [
+            "ايدي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "رابط الحساب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "رابط الحساب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "(الايدي|id)(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "الايدي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "كشف_ايدي(?: (\\d+))?$",
+          "command": [
+            "كشف_ايدي",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "كوكل.py",
+      "name": "كوكل",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "كوكل بحث ([\\s\\S]*)",
+          "command": [
+            "كوكل بحث",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "البحث عن$",
+          "command": [
+            "البحث عن",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "كوكل(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "كوكل",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "لستة.py",
+      "name": "لستة",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "لستة(?: |$)(.*)",
+          "command": [
+            "لستة",
+            "tools"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "متحركات ساد.py",
+      "name": "متحركات ساد",
+      "exec_ok": true,
+      "handlers_ar_cmd": 9,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "س1$",
+          "command": [
+            "س1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س2$",
+          "command": [
+            "س2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س3$",
+          "command": [
+            "س3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س4$",
+          "command": [
+            "س4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س5$",
+          "command": [
+            "س5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س6$",
+          "command": [
+            "س6",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س7$",
+          "command": [
+            "س7",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س8$",
+          "command": [
+            "س8",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "س9$",
+          "command": [
+            "س9",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "متحركات كيوت.py",
+      "name": "متحركات كيوت",
+      "exec_ok": true,
+      "handlers_ar_cmd": 7,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ك1$",
+          "command": [
+            "ك1",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك2$",
+          "command": [
+            "ك2",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك3$",
+          "command": [
+            "ك3",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك4$",
+          "command": [
+            "ك4",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك5$",
+          "command": [
+            "ك5",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك6$",
+          "command": [
+            "ك6",
+            "extra"
+          ]
+        },
+        {
+          "pattern": "ك7$",
+          "command": [
+            "ك7",
+            "extra"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "معلومات الحساب.py",
+      "name": "معلومات الحساب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "قائمه (جميع القنوات|القنوات المشرف عليها|قنواتي)",
+          "command": null
+        },
+        {
+          "pattern": "قائمه (جميع المجموعات|مجموعات اديرها|كروباتي)$",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "معلوماتي$",
+          "command": [
+            "معلوماتي",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "كروباته(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "كروباته",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "معلومات الكروب.py",
+      "name": "معلومات الكروب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "المشرفين(?: |$)(.*)",
+          "command": [
+            "المشرفين",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "البوتات(?: |$)(.*)",
+          "command": [
+            "البوتات",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "الاعضاء(?: |$)(.*)",
+          "command": [
+            "الاعضاء",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "معلومات(?: |$)(.*)",
+          "command": [
+            "معلومات",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ملخص معلومات.py",
+      "name": "ملخص معلومات",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "تخزين الكروب(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تخزين الكروب",
+            "utils"
+          ]
+        },
+        {
+          "pattern": "تخزين المستخدم(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "تخزين المستخدم",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ملفات السورس.py",
+      "name": "ملفات السورس",
+      "exec_ok": true,
+      "handlers_ar_cmd": 5,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "المكاتب",
+          "command": null
+        },
+        {
+          "pattern": "الملفات$",
+          "command": [
+            "الملفات",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "فاراتي$",
+          "command": [
+            "فاراتي",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "متى$",
+          "command": [
+            "متى",
+            "tools"
+          ]
+        },
+        {
+          "pattern": "رابط مباشر",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ملفات خارجيه.py",
+      "name": "ملفات خارجيه",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ملكية.py",
+      "name": "ملكية",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "ملكية (.*)",
+          "command": [
+            "ملكية",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "منشن.py",
+      "name": "منشن",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "منشن(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "الغاء منشن",
+          "command": null
+        },
+        {
+          "pattern": "تاك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "الغاء تاك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "منوع.py",
+      "name": "منوع",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 14,
+      "on_patterns": [
+        {
+          "pattern": "صلاه(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "دعوه للمكالمه(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "بدء مكالمه(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "بلي$",
+          "command": null
+        },
+        {
+          "pattern": "اذكار$",
+          "command": null
+        },
+        {
+          "pattern": "كت$",
+          "command": null
+        },
+        {
+          "pattern": "خيروك$",
+          "command": null
+        },
+        {
+          "pattern": "اذكار عشر$",
+          "command": null
+        },
+        {
+          "pattern": "شنو رأيك بهذا$",
+          "command": null
+        },
+        {
+          "pattern": "بوسة$",
+          "command": null
+        },
+        {
+          "pattern": "فك الحظر$",
+          "command": null
+        },
+        {
+          "pattern": "(تاريخه|تاريخة)$",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "توليد(.*)",
+          "command": null
+        },
+        {
+          "pattern": "المعلومات(.*)",
+          "command": null
+        },
+        {
+          "pattern": "جيك(.*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ميم.py",
+      "name": "ميم",
+      "exec_ok": true,
+      "handlers_ar_cmd": 9,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "^\\:/$",
+          "command": [
+            "\\:",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "^\\-_-$",
+          "command": [
+            "-_-",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "^\\;_;$",
+          "command": [
+            ";_;",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "هفف$",
+          "command": [
+            "هفف",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "فصخ ([\\s\\S]*)",
+          "command": [
+            "فصخ",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "عيد (\\d*) ([\\s\\S]*)",
+          "command": [
+            "عيد",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "meme",
+          "command": [
+            "meme",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "give",
+          "command": [
+            "give",
+            "fun"
+          ]
+        },
+        {
+          "pattern": "sadmin$",
+          "command": [
+            "sadmin",
+            "fun"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ميمز.py",
+      "name": "ميمز",
+      "exec_ok": true,
+      "handlers_ar_cmd": 2,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 80,
+      "on_patterns": [
+        {
+          "pattern": "حالتي ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "الاغنية ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "ايميل وهمي(?: |$)(.*)",
+          "command": null
+        },
+        {
+          "pattern": "غنيلي$",
+          "command": null
+        },
+        {
+          "pattern": "شعر$",
+          "command": null
+        },
+        {
+          "pattern": "قران$",
+          "command": null
+        },
+        {
+          "pattern": "ثيم$",
+          "command": null
+        },
+        {
+          "pattern": "لاتغلط$",
+          "command": null
+        },
+        {
+          "pattern": "بجيت$",
+          "command": null
+        },
+        {
+          "pattern": "نشاقة$",
+          "command": null
+        },
+        {
+          "pattern": "احب الله$",
+          "command": null
+        },
+        {
+          "pattern": "روح$",
+          "command": null
+        },
+        {
+          "pattern": "انمي1$",
+          "command": null
+        },
+        {
+          "pattern": "انمي2$",
+          "command": null
+        },
+        {
+          "pattern": "انمي3$",
+          "command": null
+        },
+        {
+          "pattern": "انمي4$",
+          "command": null
+        },
+        {
+          "pattern": "انمي5$",
+          "command": null
+        },
+        {
+          "pattern": "انمي6$",
+          "command": null
+        },
+        {
+          "pattern": "انمي7$",
+          "command": null
+        },
+        {
+          "pattern": "انمي8$",
+          "command": null
+        },
+        {
+          "pattern": "انمي9$",
+          "command": null
+        },
+        {
+          "pattern": "انمي10$",
+          "command": null
+        },
+        {
+          "pattern": "زيج2$",
+          "command": null
+        },
+        {
+          "pattern": "زيج$",
+          "command": null
+        },
+        {
+          "pattern": "(شيله عبود|شيلة عبود)",
+          "command": null
+        },
+        {
+          "pattern": "تخوني$",
+          "command": null
+        },
+        {
+          "pattern": "(?:احب )?العراق$",
+          "command": null
+        },
+        {
+          "pattern": "مستمرة الكلاوات$",
+          "command": null
+        },
+        {
+          "pattern": "اخت التنيج$",
+          "command": null
+        },
+        {
+          "pattern": "اذا اكمشك$",
+          "command": null
+        },
+        {
+          "pattern": "اسكت$",
+          "command": null
+        },
+        {
+          "pattern": "افتهمنا$",
+          "command": null
+        },
+        {
+          "pattern": "اكل خرا$",
+          "command": null
+        },
+        {
+          "pattern": "الكعده وياكم",
+          "command": null
+        },
+        {
+          "pattern": "الكمر اني$",
+          "command": null
+        },
+        {
+          "pattern": "اللهم لا شماته$",
+          "command": null
+        },
+        {
+          "pattern": "اني مااكدر$",
+          "command": null
+        },
+        {
+          "pattern": "بقولك ايه$",
+          "command": null
+        },
+        {
+          "pattern": "تف على شرفك$",
+          "command": null
+        },
+        {
+          "pattern": "شجلبت$",
+          "command": null
+        },
+        {
+          "pattern": "شكد شفت ناس$",
+          "command": null
+        },
+        {
+          "pattern": "صباح القنادر$",
+          "command": null
+        },
+        {
+          "pattern": "ضحكة فيطية$",
+          "command": null
+        },
+        {
+          "pattern": "طاهر القلب",
+          "command": null
+        },
+        {
+          "pattern": "غطيلي$",
+          "command": null
+        },
+        {
+          "pattern": "في منتصف الجبهة$",
+          "command": null
+        },
+        {
+          "pattern": "لاتقتل المتعه$",
+          "command": null
+        },
+        {
+          "pattern": "لا لتغلط$",
+          "command": null
+        },
+        {
+          "pattern": "لا يمه لا$",
+          "command": null
+        },
+        {
+          "pattern": "لحد يحجي وياي$",
+          "command": null
+        },
+        {
+          "pattern": "ماادري يعني$",
+          "command": null
+        },
+        {
+          "pattern": "منو انت$",
+          "command": null
+        },
+        {
+          "pattern": "مو صوجكم$",
+          "command": null
+        },
+        {
+          "pattern": "خوش تسولف",
+          "command": null
+        },
+        {
+          "pattern": "يع$",
+          "command": null
+        },
+        {
+          "pattern": "يعني مااعرف$",
+          "command": null
+        },
+        {
+          "pattern": "يامرحبا$",
+          "command": null
+        },
+        {
+          "pattern": "منو انتة$",
+          "command": null
+        },
+        {
+          "pattern": "ماتستحي$",
+          "command": null
+        },
+        {
+          "pattern": "عيب$",
+          "command": null
+        },
+        {
+          "pattern": "عنعانم$",
+          "command": null
+        },
+        {
+          "pattern": "طبك مرض$",
+          "command": null
+        },
+        {
+          "pattern": "سييي$",
+          "command": null
+        },
+        {
+          "pattern": "سبيدر مان",
+          "command": null
+        },
+        {
+          "pattern": "خاف حرام$",
+          "command": null
+        },
+        {
+          "pattern": "تحيه لاختك$",
+          "command": null
+        },
+        {
+          "pattern": "امشي كحبة$",
+          "command": null
+        },
+        {
+          "pattern": "امداك$",
+          "command": null
+        },
+        {
+          "pattern": "الحس$",
+          "command": null
+        },
+        {
+          "pattern": "اطلع برا$",
+          "command": null
+        },
+        {
+          "pattern": "اوني تشان$",
+          "command": null
+        },
+        {
+          "pattern": "اوني تشان2$",
+          "command": null
+        },
+        {
+          "pattern": "كعدت الديوث$",
+          "command": null
+        },
+        {
+          "pattern": "خبز يابس$",
+          "command": null
+        },
+        {
+          "pattern": "خيار بصل$",
+          "command": null
+        },
+        {
+          "pattern": "ماي ارو$",
+          "command": null
+        },
+        {
+          "pattern": "ميمز (\\S+) (.+)",
+          "command": null
+        },
+        {
+          "pattern": "قائمة الميمز",
+          "command": null
+        },
+        {
+          "pattern": "ازالة_البصمات",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "ازالة(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        },
+        {
+          "pattern": "اوامر الميمز$",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "نشر تلقائي.py",
+      "name": "نشر تلقائي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 2,
+      "on_patterns": [
+        {
+          "pattern": "(نشر_تلقائي|النشر_التلقائي)",
+          "command": null
+        },
+        {
+          "pattern": "(ايقاف_نشر|ايقاف_النشر)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "نص.py",
+      "name": "نص",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [
+        {
+          "pattern": "تحويل نص ?(.*)",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "نوم.py",
+      "name": "نوم",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        },
+        {
+          "pattern": "نوم(?:\\s|$)([\\s\\S]*)",
+          "command": [
+            "نوم",
+            "utils"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "همسه.py",
+      "name": "همسه",
+      "exec_ok": true,
+      "handlers_ar_cmd": 0,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 4,
+      "on_patterns": [
+        {
+          "pattern": "همسة ?(.*)",
+          "command": null
+        },
+        {
+          "pattern": "م27",
+          "command": null
+        },
+        {
+          "pattern": "الهمسة",
+          "command": null
+        },
+        {
+          "pattern": "اكس او$",
+          "command": null
+        }
+      ],
+      "patterns": [],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ياعلي.py",
+      "name": "ياعلي",
+      "exec_ok": true,
+      "handlers_ar_cmd": 3,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [
+        {
+          "pattern": "هاك",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "اشتراك (كروب|خاص)$",
+          "command": null
+        },
+        {
+          "pattern": "تعطيل (كروب|خاص)$",
+          "command": null
+        },
+        {
+          "pattern": null,
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "يوتيوب.py",
+      "name": "يوتيوب",
+      "exec_ok": true,
+      "handlers_ar_cmd": 4,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 1,
+      "on_patterns": [
+        {
+          "pattern": "تيك توك(?: |$)(.*)",
+          "command": null
+        }
+      ],
+      "patterns": [
+        {
+          "pattern": "تحميل ص(?: |$)(.*)",
+          "command": [
+            "تحميل ص",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "تحميل ف(?: |$)(.*)",
+          "command": [
+            "تحميل ف",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "يوت(?: |$)(\\d*)? ?([\\s\\S]*)",
+          "command": [
+            "يوت",
+            "misc"
+          ]
+        },
+        {
+          "pattern": "انستا (.*)",
+          "command": [
+            "انستا",
+            "misc"
+          ]
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    },
+    {
+      "file": "ييبنك.py",
+      "name": "ييبنك",
+      "exec_ok": true,
+      "handlers_ar_cmd": 1,
+      "handlers_bot_cmd": 0,
+      "handlers_on": 0,
+      "on_patterns": [],
+      "patterns": [
+        {
+          "pattern": "بنك(?:\\s|$)([\\s\\S]*)",
+          "command": null
+        }
+      ],
+      "error_type": null,
+      "error": null,
+      "traceback_tail": null,
+      "missing_module": null,
+      "classification": "load_ok",
+      "stdout_tail": null,
+      "stderr_tail": null
+    }
+  ]
+}

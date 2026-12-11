@@ -1,0 +1,100 @@
+{
+  "name": "T3rmx UserBot",
+  "description": "T3rmx UserBot is an independent, modular Telegram automation framework built with Python, designed for extensibility, reliability, security, and advanced Telegram MTProto interactions.",
+  "repository": "https://github.com/T3rmx/T3rmx-UserBot",
+  "logo": "https://t.me/i/userpic/320/T3rmx_Support_channel.jpg",
+  "keywords": [
+    "telegram",
+    "userbot",
+    "telethon",
+    "t3rmx",
+    "python"
+  ],
+  "stack": "container",
+  "env": {
+    "APP_ID": {
+      "description": "Telegram API ID from https://my.telegram.org (API_ID is also accepted as a backward-compatible alias)",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Telegram API hash from https://my.telegram.org",
+      "required": true
+    },
+    "STRING_SESSION": {
+      "description": "User's Telegram session string (Telethon string session for the account that will run the userbot)",
+      "required": true
+    },
+    "TG_BOT_TOKEN": {
+      "description": "Telegram bot token from @BotFather (assistant/inline features)",
+      "required": true
+    },
+    "TG_BOT_USERNAME": {
+      "description": "Assistant bot username (with or without @)",
+      "required": true
+    },
+    "ALIVE_NAME": {
+      "description": "Display name for alive/profile messages",
+      "value": "T3rmx UserBot",
+      "required": false
+    },
+    "TZ": {
+      "description": "Timezone",
+      "value": "UTC",
+      "required": false
+    },
+    "ENV": {
+      "description": "Runtime environment",
+      "value": "production",
+      "required": false
+    },
+    "DATABASE_URL": {
+      "description": "PostgreSQL connection URL for this deployment's own database (use a Railway Postgres reference variable)",
+      "required": true
+    },
+    "COMMAND_HAND_LER": {
+      "description": "Primary command prefix",
+      "value": ".",
+      "required": false
+    },
+    "SUDO_COMMAND_HAND_LER": {
+      "description": "Sudo command prefix",
+      "value": "،",
+      "required": false
+    },
+    "VCMODE": {
+      "description": "Enable T3rmx-VC integration intent (requires verified backend for call control)",
+      "value": "false",
+      "required": false
+    },
+    "VC_SESSION": {
+      "description": "Optional VC session (if used by a verified backend)",
+      "required": false,
+      "value": ""
+    },
+    "T3RMX_OWNER_ID": {
+      "description": "Telegram numeric user ID of the deployer/owner (controls privileged commands for this instance)",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "Alias for T3RMX_OWNER_ID (deployment owner Telegram user ID). Optional if T3RMX_OWNER_ID is set.",
+      "required": false
+    },
+    "PRIVATE_GROUP_BOT_API_ID": {
+      "description": "Optional: bot log group/channel ID for internal logs",
+      "required": false
+    },
+    "PM_LOGGER_GROUP_ID": {
+      "description": "Optional: PM logger group/channel ID",
+      "required": false
+    },
+    "API_ID": {
+      "description": "Backward-compatible alias for APP_ID (Telegram API ID). Optional if APP_ID is set.",
+      "required": false
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1
+    }
+  }
+}
