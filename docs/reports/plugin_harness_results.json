@@ -5,7 +5,7 @@
     "failed": 0,
     "with_ar_cmd": 94,
     "with_bot_cmd": 0,
-    "with_on": 34,
+    "with_on": 33,
     "by_classification": {
       "load_ok": 106
     },
@@ -2249,7 +2249,7 @@
           "command": null
         },
         {
-          "pattern": "بك",
+          "pattern": "بك$",
           "command": null
         }
       ],
@@ -5366,95 +5366,19 @@
           "command": null
         },
         {
-          "pattern": "لاتغلط$",
+          "pattern": "سبوب$",
           "command": null
         },
         {
-          "pattern": "بجيت$",
+          "pattern": "عنصرية$",
           "command": null
         },
         {
-          "pattern": "نشاقة$",
+          "pattern": "بكاء$",
           "command": null
         },
         {
-          "pattern": "احب الله$",
-          "command": null
-        },
-        {
-          "pattern": "روح$",
-          "command": null
-        },
-        {
-          "pattern": "انمي1$",
-          "command": null
-        },
-        {
-          "pattern": "انمي2$",
-          "command": null
-        },
-        {
-          "pattern": "انمي3$",
-          "command": null
-        },
-        {
-          "pattern": "انمي4$",
-          "command": null
-        },
-        {
-          "pattern": "انمي5$",
-          "command": null
-        },
-        {
-          "pattern": "انمي6$",
-          "command": null
-        },
-        {
-          "pattern": "انمي7$",
-          "command": null
-        },
-        {
-          "pattern": "انمي8$",
-          "command": null
-        },
-        {
-          "pattern": "انمي9$",
-          "command": null
-        },
-        {
-          "pattern": "انمي10$",
-          "command": null
-        },
-        {
-          "pattern": "زيج2$",
-          "command": null
-        },
-        {
-          "pattern": "زيج$",
-          "command": null
-        },
-        {
-          "pattern": "(شيله عبود|شيلة عبود)",
-          "command": null
-        },
-        {
-          "pattern": "تخوني$",
-          "command": null
-        },
-        {
-          "pattern": "(?:احب )?العراق$",
-          "command": null
-        },
-        {
-          "pattern": "مستمرة الكلاوات$",
-          "command": null
-        },
-        {
-          "pattern": "اخت التنيج$",
-          "command": null
-        },
-        {
-          "pattern": "اذا اكمشك$",
+          "pattern": "ضحكشديد$",
           "command": null
         },
         {
@@ -5462,23 +5386,99 @@
           "command": null
         },
         {
-          "pattern": "افتهمنا$",
+          "pattern": "راحة$",
           "command": null
         },
         {
-          "pattern": "اكل خرا$",
+          "pattern": "حزن$",
           "command": null
         },
         {
-          "pattern": "الكعده وياكم",
+          "pattern": "صدمة$",
           "command": null
         },
         {
-          "pattern": "الكمر اني$",
+          "pattern": "مرح$",
           "command": null
         },
         {
-          "pattern": "اللهم لا شماته$",
+          "pattern": "رقص$",
+          "command": null
+        },
+        {
+          "pattern": "برائة$",
+          "command": null
+        },
+        {
+          "pattern": "خجل$",
+          "command": null
+        },
+        {
+          "pattern": "مصيبة$",
+          "command": null
+        },
+        {
+          "pattern": "غمزة$",
+          "command": null
+        },
+        {
+          "pattern": "مراقبة$",
+          "command": null
+        },
+        {
+          "pattern": "حفلة$",
+          "command": null
+        },
+        {
+          "pattern": "تفكير$",
+          "command": null
+        },
+        {
+          "pattern": "(شيله عبود|شيلة عبود)",
+          "command": null
+        },
+        {
+          "pattern": "تربيت$",
+          "command": null
+        },
+        {
+          "pattern": "(?:احب )?العراق$",
+          "command": null
+        },
+        {
+          "pattern": "مصافحة$",
+          "command": null
+        },
+        {
+          "pattern": "رائحة$",
+          "command": null
+        },
+        {
+          "pattern": "دموع$",
+          "command": null
+        },
+        {
+          "pattern": "شفيق$",
+          "command": null
+        },
+        {
+          "pattern": "عصبية$",
+          "command": null
+        },
+        {
+          "pattern": "تسليك$",
+          "command": null
+        },
+        {
+          "pattern": "سخرية$",
+          "command": null
+        },
+        {
+          "pattern": "زعنونة$",
+          "command": null
+        },
+        {
+          "pattern": "سجود$",
           "command": null
         },
         {
@@ -5798,13 +5798,8 @@
       "exec_ok": true,
       "handlers_ar_cmd": 3,
       "handlers_bot_cmd": 0,
-      "handlers_on": 1,
-      "on_patterns": [
-        {
-          "pattern": "هاك",
-          "command": null
-        }
-      ],
+      "handlers_on": 0,
+      "on_patterns": [],
       "patterns": [
         {
           "pattern": "اشتراك (كروب|خاص)$",

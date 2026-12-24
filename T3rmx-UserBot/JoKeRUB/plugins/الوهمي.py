@@ -205,6 +205,6 @@ async def homer(homer):
     await homer.edit(N)
 
 
-@l313l.on(admin_cmd(pattern=r"بك"))
+@l313l.on(admin_cmd(pattern=r"بك$"))
 async def pig(pig):
     await pig.edit(Z)

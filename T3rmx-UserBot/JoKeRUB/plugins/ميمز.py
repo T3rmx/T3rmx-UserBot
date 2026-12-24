@@ -234,91 +234,91 @@ async def jepThe(theme):
   except Exception:
     await theme.edit("**تعذر إرسال الميم حالياً**")
   await theme.delete()
-@l313l.on(admin_cmd(outgoing=True, pattern="لاتغلط$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="سبوب$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/4")
-@l313l.on(admin_cmd(outgoing=True, pattern="بجيت$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="عنصرية$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/5")
-@l313l.on(admin_cmd(outgoing=True, pattern="نشاقة$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="بكاء$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/3")
-@l313l.on(admin_cmd(outgoing=True, pattern="احب الله$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="ضحكشديد$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/2")
-@l313l.on(admin_cmd(outgoing=True, pattern="روح$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="اسكت$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/6")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي1$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="راحة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/7")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي2$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="حزن$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/9")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي3$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="صدمة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/11")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي4$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="مرح$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/12")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي5$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="رقص$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/13")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي6$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="برائة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/14")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي7$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="خجل$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/15")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي8$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="مصيبة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/16")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي9$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="غمزة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/17")
-@l313l.on(admin_cmd(outgoing=True, pattern="انمي10$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="مراقبة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/18")
-@l313l.on(admin_cmd(outgoing=True, pattern="زيج2$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="حفلة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/19")
-@l313l.on(admin_cmd(outgoing=True, pattern="زيج$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="تفكير$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/20")
 @l313l.on(admin_cmd(outgoing=True, pattern="(شيله عبود|شيلة عبود)"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/21")
-@l313l.on(admin_cmd(outgoing=True, pattern="تخوني$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="تربيت$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/26")
 @l313l.on(admin_cmd(outgoing=True, pattern=r"(?:احب )?العراق$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/27")
-@l313l.on(admin_cmd(outgoing=True, pattern="مستمرة الكلاوات$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="مصافحة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/28")
-@l313l.on(admin_cmd(outgoing=True, pattern="اخت التنيج$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="رائحة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/30")
-@l313l.on(admin_cmd(outgoing=True, pattern="اذا اكمشك$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="دموع$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/31")
-@l313l.on(admin_cmd(outgoing=True, pattern="اسكت$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="شفيق$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/32")
-@l313l.on(admin_cmd(outgoing=True, pattern="افتهمنا$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="عصبية$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/33")
-@l313l.on(admin_cmd(outgoing=True, pattern="اكل خرا$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="تسليك$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/34")
-@l313l.on(admin_cmd(outgoing=True, pattern="الكعده وياكم"))
+@l313l.on(admin_cmd(outgoing=True, pattern="سخرية$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/35")
-@l313l.on(admin_cmd(outgoing=True, pattern="الكمر اني$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="زعنونة$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/36")
-@l313l.on(admin_cmd(outgoing=True, pattern="اللهم لا شماته$"))
+@l313l.on(admin_cmd(outgoing=True, pattern="سجود$"))
 async def jepmeme(memejep):
   await _send_meme_sound(memejep, "https://t.me/MemeSoundJep/37")
 @l313l.on(admin_cmd(outgoing=True, pattern="اني مااكدر$"))

@@ -5436,7 +5436,7 @@
       "handlers": {
         "ar_cmd": 3,
         "bot_cmd": 0,
-        "on": 1
+        "on": 0
       },
       "patterns_sample": [
         {
@@ -5453,8 +5453,7 @@
         }
       ],
       "config_attributes_referenced": [
-        "TG_BOT_TOKEN",
-        "TG_BOT_USERNAME"
+        "TG_BOT_TOKEN"
       ],
       "config_attributes_missing_from_config": [],
       "required_external_services": [
